@@ -1,0 +1,16 @@
+{
+  "project": "Void Drifters",
+  "character_profile": {
+    "id": "00",
+    "name": "Nyx",
+    "archetype": "Gray Wolf",
+    "role": "Protagonist",
+    "visual_consistency": {
+      "hair_and_ears": "Silver-gray wolf ears and tail, sharp amber eyes",
+      "outfit": "Cyberpunk tactical coat with glowing teal circuit seams",
+      "signature_props": "Data dagger, weathered visor"
+    },
+    "prompt_anchor": "anime style, cyberpunk aesthetic, silver-gray wolf girl, sharp amber eyes, dark tactical coat with teal neon accents, cinematic lighting, consistent character design",
+    "negative_prompt": "blurry, inconsistent outfit, extra limbs, low quality, deformed hands"
+  }
+}
